@@ -6,3 +6,7 @@
 
 # 開発
 * [Deviseセットアップ](https://github.com/k2works/rails-auth-sample/wiki/Devise%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)
+
+# 参照
++ [k2works/rails4-auth-controll](https://github.com/k2works/rails4-auth-controll)
++ [k2works / railscrudtabformsample_web](https://registry.hub.docker.com/u/k2works/railscrudtabformsample_web/)
